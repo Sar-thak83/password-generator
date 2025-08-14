@@ -1,0 +1,4 @@
+*.exe
+.gitattributes
+.txt
+.idea
